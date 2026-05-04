@@ -4,11 +4,11 @@ This is a Next.js application for a Multimodal RAG (Retrieval-Augmented Generati
 
 
 <p align="center">
-  <img src="README-images/chat1.png" alt="Step1">
+  <img src="README-images/multimodalimage.png" alt="Step1">
 </p>
 
 <p align="center">
-  <img src="README-images/chat2.png" alt="Step1">
+  <img src="README-images/multimodaltext.png" alt="Step1">
 </p>
 
 
